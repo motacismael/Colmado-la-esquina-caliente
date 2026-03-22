@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Colmado La Esquina Caliente — Tu colmado de confianza en el Centro de San Juan de la Maguana. Productos frescos, esenciales del hogar y servicio rápido.">
+  <title>Colmado La Esquina Caliente — San Juan Digital 2025</title>
+  <link rel="preload" as="image" href="images/hero.avif" type="image/avif">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Skip to content -->
+  <a href="#main" class="skip-link">Saltar al contenido</a>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#" class="header__logo" aria-label="Colmado La Esquina Caliente — Inicio">
+        <img src="assets/logo.png" alt="Colmado La Esquina Caliente" class="header__logo-img">
+      </a>
+
+      <nav class="header__nav" id="nav" aria-label="Navegación principal">
+        <a href="#about" class="header__nav-link">Nosotros</a>
+        <a href="#productos" class="header__nav-link">Productos</a>
+        <a href="#info" class="header__nav-link">Info</a>
+        <a href="#ubicacion" class="header__nav-link">Ubicación</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="header__cart-btn" id="cart-toggle" aria-label="Abrir carrito">
+          <i data-lucide="shopping-cart"></i>
+          <span class="header__cart-badge" id="cart-badge" hidden>0</span>
+        </button>
+        <button class="header__menu-btn" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+          <i data-lucide="menu" id="menu-icon-open"></i>
+          <i data-lucide="x" id="menu-icon-close" hidden></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav -->
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <a href="#about" class="mobile-nav__link">Nosotros</a>
+      <a href="#productos" class="mobile-nav__link">Productos</a>
+      <a href="#info" class="mobile-nav__link">Info</a>
+      <a href="#ubicacion" class="mobile-nav__link">Ubicación</a>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- Hero -->
+    <section class="hero" role="img" aria-label="Fachada del Colmado La Esquina Caliente en el barrio Centro de San Juan de la Maguana" style="background-image: url('images/hero.avif');">
+      <div class="hero__overlay"></div>
+      <div class="hero__content container">
+        <div class="hero__badge">
+          <i data-lucide="map-pin"></i>
+          Centro, San Juan
+        </div>
+        <h1 class="hero__title">Colmado La Esquina Caliente</h1>
+        <p class="hero__desc">Tu colmado de confianza. Productos frescos, esenciales del hogar y servicio rápido en el corazón del barrio.</p>
+        <div class="hero__ctas">
+          <a href="https://wa.me/18095550121" target="_blank" rel="noopener" class="btn btn--whatsapp">
+            <i data-lucide="message-circle"></i>
+            Contáctanos por WhatsApp
+          </a>
+          <a href="#productos" class="btn btn--ghost">
+            Ver productos
+          </a>
+        </div>
+        <div class="hero__hours">
+          <i data-lucide="clock"></i>
+          <span>Abierto diario: 8:00 AM – 12:00 AM</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about">
+      <div class="container about__inner">
+        <h2 class="about__title">Sobre Nosotros</h2>
+        <p class="about__text">Sirviendo a la comunidad del Centro por más de una década, Colmado La Esquina Caliente es tu lugar de confianza para las compras del día, productos frescos y artículos esenciales del hogar. Ya seas residente del barrio o estés de visita, estamos aquí para ofrecerte un servicio rápido, amable y productos de calidad.</p>
+        <figure class="about__figure">
+          <img src="images/colmado-interior.png"
+               alt="Interior del Colmado La Esquina Caliente mostrando estantes organizados con productos frescos, bebidas, arroz, aceite y artículos esenciales del hogar en el barrio Centro de San Juan de la Maguana"
+               class="about__image"
+               loading="lazy"
+               width="800"
+               height="450">
+          <figcaption class="about__caption">Nuestro colmado, siempre surtido para ti.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section id="productos" class="products">
+      <div class="container">
+        <div class="products__header">
+          <div>
+            <span class="products__label">Catálogo 2025</span>
+            <h2 class="products__title">Nuestros Productos</h2>
+          </div>
+        </div>
+
+        <div class="products__grid" id="products-grid">
+          <!-- Products injected by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Info + CTA -->
+    <section id="info" class="info-section">
+      <div class="container info-section__inner">
+
+        <!-- Business info -->
+        <div class="info-card">
+          <h2 class="info-card__title">Información del Negocio</h2>
+          <div class="info-card__grid">
+
+            <div class="info-item">
+              <div class="info-item__icon">
+                <i data-lucide="clock"></i>
+              </div>
+              <div>
+                <h3 class="info-item__label">Horario</h3>
+                <p class="info-item__sub">Diario</p>
+                <p class="info-item__value">8:00 AM – 12:00 AM</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-item__icon">
+                <i data-lucide="map-pin"></i>
+              </div>
+              <div>
+                <h3 class="info-item__label">Ubicación</h3>
+                <p class="info-item__sub">Centro, San Juan de la Maguana, Calle Independencia #45</p>
+                <a href="https://maps.app.goo.gl/5muuQFi6Fbb4YdZDA" target="_blank" rel="noopener" class="info-item__link">
+                  Ver en Google Maps <i data-lucide="chevron-right"></i>
+                </a>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-item__icon">
+                <i data-lucide="banknote"></i>
+              </div>
+              <div>
+                <h3 class="info-item__label">Método de pago</h3>
+                <p class="info-item__sub">Efectivo</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-item__icon">
+                <i data-lucide="phone"></i>
+              </div>
+              <div>
+                <h3 class="info-item__label">Contacto</h3>
+                <p class="info-item__sub">WhatsApp</p>
+                <a href="tel:+18095550121" class="info-item__value">+1 809-555-0121</a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- CTA -->
+        <div class="cta-card">
+          <div class="cta-card__bg"></div>
+          <div class="cta-card__content">
+            <h2 class="cta-card__title">¿Listo para ordenar?</h2>
+            <p class="cta-card__desc">Procesamos todos nuestros pedidos de forma rápida y segura a través de WhatsApp. ¡Envíanos un mensaje y preparamos tu pedido al instante!</p>
+            <button class="btn btn--whatsapp btn--full" id="cta-order-btn">
+              <i data-lucide="message-circle"></i>
+              Enviar pedido por WhatsApp
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Location -->
+    <section id="ubicacion" class="location">
+      <div class="container">
+        <div class="location__header">
+          <div>
+            <h2 class="location__title">Nuestra Ubicación</h2>
+            <p class="location__address">Calle Independencia #45, San Juan de la Maguana</p>
+          </div>
+          <a href="https://maps.app.goo.gl/5muuQFi6Fbb4YdZDA" target="_blank" rel="noopener" class="btn btn--outline-primary btn--sm">
+            Abrir en Google Maps
+            <i data-lucide="external-link"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__main">
+        <div class="footer__brand">
+          <a href="#" class="footer__logo" aria-label="Colmado La Esquina Caliente — Inicio">
+            <img src="assets/logo.png" alt="Colmado La Esquina Caliente" class="footer__logo-img">
+          </a>
+          <p class="footer__desc">Plataforma de comercio local alineada con el sistema de diseño institucional de la AC-SJM. Calidad y conveniencia para nuestra comunidad.</p>
+        </div>
+        <div class="footer__links-group">
+          <h4 class="footer__links-title">Enlaces</h4>
+          <ul class="footer__links">
+            <li><a href="#about">Nosotros</a></li>
+            <li><a href="#productos">Productos</a></li>
+            <li><a href="#info">Información</a></li>
+            <li><a href="#ubicacion">Ubicación</a></li>
+          </ul>
+        </div>
+        <div class="footer__links-group">
+          <h4 class="footer__links-title">Contacto</h4>
+          <ul class="footer__links">
+            <li><a href="https://wa.me/18095550121" target="_blank" rel="noopener">WhatsApp</a></li>
+            <li><a href="tel:+18095550121">+1 809-555-0121</a></li>
+          </ul>
+        </div>
+        <div class="footer__links-group">
+          <h4 class="footer__links-title">Institucional</h4>
+          <ul class="footer__links">
+            <li>
+              <a href="https://acsjm.org" target="_blank" rel="noopener" class="footer__acsjm-link">
+                <i data-lucide="building-2"></i>
+                Asociación Comercial SJM
+              </a>
+            </li>
+            <li>
+              <a href="https://acsjm.org" target="_blank" rel="noopener">
+                San Juan Digital 2025
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2025 Colmado La Esquina Caliente. Página creada como parte del programa <a href="https://acsjm.org" target="_blank" rel="noopener">San Juan Digital 2025</a> de la <a href="https://acsjm.org" target="_blank" rel="noopener">Asociación Comercial de San Juan de la Maguana (AC-SJM)</a>.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Drawer Overlay -->
+  <div class="drawer-overlay" id="drawer-overlay" hidden></div>
+
+  <!-- Cart Drawer -->
+  <aside class="drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-label="Carrito de compras" hidden>
+    <div class="drawer__header">
+      <h2 class="drawer__title">Tu Carrito</h2>
+      <button class="drawer__close" id="drawer-close" aria-label="Cerrar carrito">
+        <i data-lucide="x"></i>
+      </button>
+    </div>
+
+    <div class="drawer__body" id="drawer-body">
+      <!-- Cart items or empty state injected by JS -->
+    </div>
+
+    <div class="drawer__footer" id="drawer-footer" hidden>
+      <div class="drawer__totals">
+        <div class="drawer__total-row">
+          <span>Subtotal</span>
+          <span class="drawer__total-value" id="drawer-subtotal">RD$0</span>
+        </div>
+        <div class="drawer__total-row drawer__total-row--final">
+          <span>Total</span>
+          <span class="drawer__total-value drawer__total-value--big" id="drawer-total">RD$0</span>
+        </div>
+      </div>
+      <button class="btn btn--whatsapp btn--full" id="drawer-order-btn">
+        <i data-lucide="send"></i>
+        Enviar pedido por WhatsApp
+      </button>
+      <p class="drawer__note">Se abrirá WhatsApp con el resumen de tu pedido</p>
+    </div>
+  </aside>
+
+  <!-- FAB Cart (mobile) -->
+  <button class="fab" id="fab-cart" hidden aria-label="Abrir carrito">
+    <i data-lucide="shopping-cart"></i>
+    <span class="fab__badge" id="fab-badge">0</span>
+  </button>
+
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
